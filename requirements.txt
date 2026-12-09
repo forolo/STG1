@@ -4,6 +4,14 @@
 torch==1.13.0+cu117
 torch-geometric==2.4.0
 
+# Data Science, Graph & Visualization
+pandas
+scikit-learn
+networkx
+seaborn
+matplotlib
+category-encoders
+
 # Jupyter
 notebook==6.5.3
 jupyter==1.0.0
